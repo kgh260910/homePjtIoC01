@@ -1,8 +1,14 @@
 package contact;
 
+import org.springframework.beans.factory.annotation.Autowired;
+
 public class ContactRegisterService {
 	
-	final private ContactDao contactDao;
+	@Autowired
+	private ContactDao contactDao;
+	
+	public ContactRegisterService() {
+	}
 	
 	public ContactRegisterService(ContactDao contactDao) {
 		this.contactDao = contactDao;
