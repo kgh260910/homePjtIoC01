@@ -9,8 +9,13 @@ public class ContactDao {
 	
 
 	public void insert(ContactSet contactSet) {
-		// TODO Auto-generated method stub
+		contactDB.put(contactSet.getName(), contactSet);
+	}
+
+
+	public ContactSet select(String name) {
 		
+		return contactDB.get(name);
 	}
 
 }
