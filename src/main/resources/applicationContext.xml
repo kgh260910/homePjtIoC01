@@ -34,5 +34,20 @@
 		<constructor-arg ref="ctDao" />
 	</bean>
 	
+	
+	<bean id="cAdd" class="calculator.CalAdd"/>
+	<bean id="cSub" class="calculator.CalSub"/>
+	<bean id="cMul" class="calculator.CalMul"/>
+	<bean id="cDiv" class="calculator.CalDiv"/>
+	<bean id="myCalculator" class="calculator.MyCalculator"/>
+	
+	<bean id="calAssembler" class="calculator.CalAssembler">
+		<constructor-arg ref="cAdd"/>
+		<constructor-arg ref="cSub"/>
+		<constructor-arg ref="cMul"/>
+		<constructor-arg ref="cDiv"/>
+		<constructor-arg ref="myCalculator"/>
+	</bean>
+	
     
 </beans>
