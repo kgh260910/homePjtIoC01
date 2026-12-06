@@ -33,6 +33,25 @@ public class MainClass {
 					
 		}
 		
+		/*
+		 * 데이터 조회
+		 */
+		ContactSearchService contactSearchService =
+				ctx.getBean("contactSearchService", ContactSearchService.class);
+		
+		ContactSet contactSet = contactSearchService.searchContact("김과장");
+		System.out.println(contactSet.getName());
+		System.out.println(contactSet.getPhoneNumber());
+		
+		contactSet = contactSearchService.searchContact("박차장");
+		System.out.println(contactSet.getName());
+		System.out.println(contactSet.getPhoneNumber());
+		
+		contactSet = contactSearchService.searchContact("손인턴");
+		System.out.println(contactSet.getName());
+		System.out.println(contactSet.getPhoneNumber());
+		
+		
 		
 	}
 
