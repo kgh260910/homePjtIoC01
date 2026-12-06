@@ -21,6 +21,19 @@ public class MainClass {
 		String[] names = initSampleData.getNames();
 		String[] phoneNumbers = initSampleData.getPhoneNumbers();
 		
+		/*
+		 * 데이터 등록
+		 */
+		ContactRegisterService contactRegisterService =
+				ctx.getBean("contactRegisterService", ContactRegisterService.class);
+		
+		for (int i = 0; i < names.length; i++) {
+			ContactSet contactSet = new ContactSet(names[i], phoneNumbers[i]);
+			contactRegisterService.register(contactSet);
+					
+		}
+		
+		
 	}
 
 }
