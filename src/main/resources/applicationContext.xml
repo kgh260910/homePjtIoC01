@@ -6,5 +6,22 @@
     http://www.springframework.org/schema/beans/spring-beans.xsd">
 
 	<bean id="walk" class="com.home.Walk" />
+	
+	<bean id="initSampleData" class="contact.InitSampleData">
+		<property name="names">
+			<array>
+				<value>김과장</value>
+				<value>박차장</value>
+				<value>손인턴</value>
+			</array>
+		</property>
+		<property name="phoneNumbers">
+			<array>
+				<value>010-1111-2222</value>
+				<value>010-1111-3333</value>
+				<value>010-1111-4444</value>
+			</array>
+		</property>
+	</bean>
     
 </beans>
