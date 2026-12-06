@@ -14,7 +14,7 @@ public class ContactSearchService {
 			return contactDao.select(name);
 			
 		} else {
-			System.out.println("Contact information is available");
+			System.out.println("해당 정보가 없습니다.");
 			
 		}
 		

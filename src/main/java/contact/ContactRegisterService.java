@@ -22,7 +22,7 @@ public class ContactRegisterService {
 	public boolean verify(String name) {
 		
 		ContactSet contactSet = contactDao.select(name);
-		return contactSet != null ? true : false;
+		return contactSet == null ? true : false;
 	}
 	
 	
