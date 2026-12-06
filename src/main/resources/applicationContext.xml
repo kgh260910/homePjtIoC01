@@ -23,5 +23,16 @@
 			</array>
 		</property>
 	</bean>
+	
+	<bean id="ctDao" class="contact.ContactDao"/>
+	
+	<bean id="contactRegisterService" class="contact.ContactRegisterService">
+		<constructor-arg ref="ctDao"/>
+	</bean>
+	
+	<bean id="contactSearchService" class="contact.ContactSearchService">
+		<constructor-arg ref="ctDao" />
+	</bean>
+	
     
 </beans>
